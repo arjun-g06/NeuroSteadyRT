@@ -1,0 +1,19 @@
+t=  0.0s | tremor=0.00 Hz | raw=+0.000 | corrected=+0.000 | latency=158.2 us
+t=  1.0s | tremor=0.00 Hz | raw=+0.386 | corrected=+0.386 | latency=153.2 us
+t=  2.0s | tremor=5.00 Hz | raw=-0.599 | corrected=-0.575 | latency=151.3 us
+t=  3.0s | tremor=5.00 Hz | raw=+0.409 | corrected=+0.407 | latency=132.3 us
+t=  4.0s | tremor=5.00 Hz | raw=+0.209 | corrected=+0.216 | latency=116.3 us
+t=  5.0s | tremor=5.00 Hz | raw=-0.800 | corrected=-0.810 | latency=114.8 us
+t=  6.0s | tremor=5.00 Hz | raw=+0.732 | corrected=+0.739 | latency=723.0 us
+t=  7.0s | tremor=5.00 Hz | raw=+0.086 | corrected=+0.091 | latency=155.6 us
+t=  8.0s | tremor=5.00 Hz | raw=-0.922 | corrected=-0.938 | latency=146.6 us
+t=  9.0s | tremor=5.00 Hz | raw=+0.909 | corrected=+0.922 | latency=128.3 us
+t= 10.0s | tremor=5.00 Hz | raw=-0.000 | corrected=+0.002 | latency=139.7 us
+t= 11.0s | tremor=5.50 Hz | raw=-0.909 | corrected=-0.876 | latency=238.4 us
+t= 12.0s | tremor=6.00 Hz | raw=+0.922 | corrected=+0.938 | latency=125.1 us
+t= 13.0s | tremor=6.00 Hz | raw=-0.086 | corrected=-0.086 | latency=179.2 us
+t= 14.0s | tremor=6.00 Hz | raw=-0.732 | corrected=-0.749 | latency=246.5 us
+
+Samples: 1500 | Dropped: 0 | Deadline misses: 0
+Mean latency: 177.85 us | Max latency: 6566.76 us | Max release jitter: 6532.35 us
+RMS error before: 0.24651 | after: 0.09055 | reduction: 63.27%
