@@ -51,3 +51,38 @@ See `examples/linux_test.txt` for a real host-side run and `examples/linux_sampl
 - `src/filter.c`: spectral estimator and adaptive canceller
 - `src/main.c`: periodic threads, queue, logging and metrics
 - `Makefile`: build configuration
+
+## QNX 8.0 Validation Results
+
+NeuroSteadyRT was successfully compiled using
+QNX SDP 8.0 and executed on an x86_64 QNX
+virtual machine through QNX Momentics IDE
+on December 15, 2026.
+
+| Performance Metric | Observed Result |
+|---|---:|
+| Simulation duration | 20 seconds |
+| Sampling frequency | 100 Hz |
+| Samples processed | 2000 |
+| Dropped samples | 0 |
+| Deadline misses | 0 |
+| Mean latency | 1430.47 us |
+| Maximum latency | 4657.39 us |
+| Maximum release jitter | 4611.41 us |
+| RMS error before compensation | 0.24438 |
+| RMS error after compensation | 0.07751 |
+| RMS error reduction | 68.28% |
+
+The system successfully tracked a simulated
+tremor frequency transition from 5 Hz to 6 Hz
+while maintaining zero observed deadline
+misses during the 20-second test.
+
+These results demonstrate software-based
+feasibility on QNX 8.0 using synthetic motion
+signals. They do not establish clinical
+efficacy or guaranteed worst-case real-time
+performance.
+
+For Momentics-generated Makefiles, add
+`LIBS += -lm` to link the mathematical library.
